@@ -1,0 +1,1 @@
+If you have the membership just visit the url provided. If you want to fork it contact me on the discord server.
